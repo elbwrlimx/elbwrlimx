@@ -1,100 +1,112 @@
 # 👋 Hi, I'm Elber | Olá, sou o Elber
 
-**Frontend Development · Backend Development · Digital Design**  
-**Desenvolvimento Frontend · Desenvolvimento Backend · Design Digital**
+<p align="center">
+  <strong>Frontend Development · Backend Development · Digital Design</strong>
+  <br>
+  <strong>Desenvolvimento Frontend · Desenvolvimento Backend · Design Digital</strong>
+</p>
 
-I'm a Digital Media Systems student from Brazil, interested in software development, digital design, and building interactive experiences.
+<p align="center">
+  🇺🇸 Digital Media Systems student from Brazil, passionate about software development, technology, design, and interactive digital experiences.
+  <br>
+  🇧🇷 Estudante de Sistemas e Mídias Digitais, apaixonado por desenvolvimento de software, tecnologia, design e experiências digitais interativas.
+</p>
 
-Sou estudante de Sistemas e Mídias Digitais, interessado em desenvolvimento de software, design digital e criação de experiências interativas.
-
-[![Profile Views](https://komarev.com/ghpvc/?username=elbwrlimx&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/elbwrlimx)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=elbwrlimx&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
 ---
 
 ## 🌎 About Me | Sobre mim
 
-🇺🇸 I'm passionate about technology, design, and software development. My interests cover both **Frontend and Backend Development**, from creating intuitive interfaces to building APIs, managing databases, and developing software solutions.
+🇺🇸 I'm interested in the intersection of technology, design, and software development. I enjoy exploring different areas of development, from building user interfaces and interactive experiences to designing APIs, managing databases, and developing backend systems.
 
-Currently studying **Digital Media Systems**, I'm exploring technologies such as **Java, JavaScript, Spring Boot, React, HTML, CSS, and PostgreSQL**, alongside tools like **Figma and Docker**.
+Currently studying **Digital Media Systems**, I'm continuously developing my skills in **Frontend and Backend Development**, working with technologies such as **Java, JavaScript, Spring Boot, HTML, CSS, and PostgreSQL**, as well as tools like **Figma and Docker**.
 
-🇧🇷 Sou apaixonado por tecnologia, design e desenvolvimento de software. Meus interesses abrangem tanto o **desenvolvimento Frontend quanto Backend**, desde a criação de interfaces intuitivas até a construção de APIs, gerenciamento de bancos de dados e desenvolvimento de soluções de software.
+🇧🇷 Tenho interesse na interseção entre tecnologia, design e desenvolvimento de software. Gosto de explorar diferentes áreas do desenvolvimento, desde a criação de interfaces e experiências interativas até a construção de APIs, gerenciamento de bancos de dados e desenvolvimento de sistemas backend.
 
-Atualmente curso **Sistemas e Mídias Digitais**, explorando tecnologias como **Java, JavaScript, Spring Boot, React, HTML, CSS e PostgreSQL**, além de ferramentas como **Figma e Docker**.
-
----
-
-## 🛠️ Tech Stack | Tecnologias
-
-**Frontend Development**
-
-![HTML5](https://skillicons.dev/icons?i=html)
-![CSS3](https://skillicons.dev/icons?i=css)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![React](https://skillicons.dev/icons?i=react)
-![Vite](https://skillicons.dev/icons?i=vite)
-
-**Backend Development**
-
-![Java](https://skillicons.dev/icons?i=java)
-![Spring Boot](https://skillicons.dev/icons?i=spring)
-![Node.js](https://skillicons.dev/icons?i=nodejs)
-![C++](https://skillicons.dev/icons?i=cpp)
-
-**Databases & Infrastructure**
-
-![PostgreSQL](https://skillicons.dev/icons?i=postgres)
-![Redis](https://skillicons.dev/icons?i=redis)
-![Docker](https://skillicons.dev/icons?i=docker)
-![RabbitMQ](https://skillicons.dev/icons?i=rabbitmq)
-
-**Tools & Design**
-
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![Figma](https://skillicons.dev/icons?i=figma)
-![Linux](https://skillicons.dev/icons?i=linux)
-![Photoshop](https://skillicons.dev/icons?i=ps)
+Atualmente curso **Sistemas e Mídias Digitais** e sigo desenvolvendo minhas habilidades em **Frontend e Backend**, trabalhando com tecnologias como **Java, JavaScript, Spring Boot, HTML, CSS e PostgreSQL**, além de ferramentas como **Figma e Docker**.
 
 ---
 
-## 🚀 Featured Projects | Projetos em Destaque
+## 🛠️ Languages & Tools | Linguagens e Ferramentas
 
-### 🛒 [API REST E-commerce](https://github.com/elbwrlimx/api-ecommerce)
+<p align="center">
+  <strong>Frontend Development</strong>
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,bootstrap" alt="Frontend technologies" />
+</p>
 
-🇺🇸 A RESTful API for an e-commerce application, built with Spring Boot. The project explores backend development, authentication, data persistence, caching, and software architecture.
+<p align="center">
+  <strong>Backend Development</strong>
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,cpp" alt="Backend technologies" />
+</p>
 
-🇧🇷 Uma API REST para uma aplicação de e-commerce, desenvolvida com Spring Boot. O projeto explora desenvolvimento backend, autenticação, persistência de dados, cache e arquitetura de software.
+<p align="center">
+  <strong>Databases & Infrastructure</strong>
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,rabbitmq" alt="Databases and infrastructure" />
+</p>
 
-**Technologies | Tecnologias**
+<p align="center">
+  <strong>Tools & Design</strong>
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=git,github,figma,linux,ps" alt="Tools and design" />
+</p>
 
-`Java` · `Spring Boot` · `Spring Security` · `PostgreSQL` · `JPA` · `Redis` · `Docker` · `Flyway`
+---
 
-**Features | Funcionalidades**
+## 📦 Featured Projects | Projetos em Destaque
 
+### 🔹 <a href="https://github.com/elbwrlimx/api-ecommerce">🛒 API REST E-commerce</a>
+
+🇺🇸 A RESTful API for an e-commerce application built with Spring Boot. The project explores backend development, authentication, data persistence, caching, and software architecture.
+
+🇧🇷 Uma API REST para uma aplicação de e-commerce desenvolvida com Spring Boot. O projeto explora desenvolvimento backend, autenticação, persistência de dados, cache e arquitetura de software.
+
+**Stack:** `Java` · `Spring Boot` · `Spring Security` · `PostgreSQL` · `JPA` · `Redis` · `Docker` · `Flyway`
+
+**Features | Funcionalidades:**
 - JWT authentication | Autenticação JWT
 - Product and order management | Gerenciamento de produtos e pedidos
 - Search filters and caching | Filtros de busca e cache
 - API documentation with Swagger
 - Automated tests with JUnit
 
-<sub>🚧 Currently in development | Atualmente em desenvolvimento</sub>
+<p align="center">
+  <sub>🚧 Currently in development | Atualmente em desenvolvimento</sub>
+</p>
 
 ---
 
-## 📊 GitHub Statistics | Estatísticas
+## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=elbwrlimx&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=elbwrlimx&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elbwrlimx&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=elbwrlimx&layout=compact&hide_border=true&theme=transparent)
-
----
-
-## 📫 Contact | Contato
-
-[![Email](https://img.shields.io/badge/Email-elberlima44%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:elberlima44@gmail.com)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Elber%20Lima-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/elber-lima-94b070120)
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=elbwrlimx&theme=transparent&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
-*Building, learning, and exploring the digital world.* 🌐
+## 📫 Contact Me | Contato
+
+<p align="center">
+  <a href="mailto:elberlima44@gmail.com">
+    <img src="https://img.shields.io/badge/Email-elberlima44%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/elber-lima-94b070120">
+    <img src="https://img.shields.io/badge/LinkedIn-Elber%20Lima-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Building, learning, and exploring the digital world. 🌐</sub>
+  <br>
+  <sub>Construindo, aprendendo e explorando o universo digital.</sub>
+</p>
