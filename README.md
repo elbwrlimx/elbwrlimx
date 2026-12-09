@@ -1,5 +1,4 @@
-# 👋 Hi, I'm Elber | Olá, sou o Elber
-
+<h1 align="center">👋 Hi, I'm Elber | Olá, sou o Elber</h1>
 <p align="center">
   <strong>Frontend Development · Backend Development · Digital Design</strong>
   <br>
