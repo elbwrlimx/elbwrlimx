@@ -1,68 +1,78 @@
-&#x20;\<h1 align="center">Hi 👋, I'm Elber | Olá 👋, sou o Elber\</h1>
+# Hi 👋, I'm Elber | Olá 👋, sou o Elber
 
-\<p align="center">
-&#x20; \<strong>🇺🇸 IT Professional · Frontend & Backend Development · Digital Design\</strong>
-&#x20; \<br>
-&#x20; \<strong>🇧🇷 Profissional de TI · Desenvolvimento Frontend e Backend · Design Digital\</strong>
-\</p>
+<p align="center">
+  <strong>🇺🇸 Frontend Developer and Digital Media student from Brazil</strong><br>
+  <strong>🇧🇷 Desenvolvedor Frontend e estudante de Sistemas e Mídias Digitais</strong>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=elbwrlimx&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=elbwrlimx\&label=Profile%20views\&color=0e75b6\&style=flat)" alt="elbwrlimx" />
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=elbwrlimx&label=Profile%20views&color=0e75b6&style=flat" alt="elbwrlimx" />
+</p>
 
 ---
 
 ## 🌎 About Me | Sobre mim
 
-🇺🇸 I'm an IT professional with **5 years of experience in technology**, currently studying **Digital Media Systems at the Federal University of Ceará (UFC)**. I have a technical background in Telecommunications and an interest in software development, digital design, and interactive experiences.
+🇺🇸 I'm passionate about design, technology, and building interactive digital experiences. Currently studying **Systems and Digital Media at the Federal University of Ceará (UFC)** and evolving as a **Frontend Developer**, working with **HTML, CSS, JavaScript, Java**, and tools like **Figma**.
 
-I'm developing my skills in **Frontend and Backend Development**, exploring everything from user interfaces and web applications to REST APIs, database management, and software architecture. My current technologies include **Java, JavaScript, Spring Boot, HTML, CSS, and PostgreSQL**, alongside tools like **Figma, Docker, and Git**.
+My background also includes **IT technical support**, with experience in troubleshooting, computer networks, operating systems, and solving technical problems. I have a technical degree in Telecommunications from **IFCE**, which helped build my foundation in technology.
 
-🇧🇷 Sou profissional de TI com **5 anos de experiência na área de tecnologia**, atualmente graduando em **Sistemas e Mídias Digitais pela Universidade Federal do Ceará (UFC)**. Tenho formação técnica em Telecomunicações e interesse em desenvolvimento de software, design digital e experiências interativas.
+I enjoy exploring the intersection between design and development, creating interfaces that are not only functional but also intuitive and accessible.
 
-Venho aprofundando meus conhecimentos em **desenvolvimento Frontend e Backend**, explorando desde interfaces e aplicações web até APIs REST, gerenciamento de bancos de dados e arquitetura de software. Entre as tecnologias que utilizo estão **Java, JavaScript, Spring Boot, HTML, CSS e PostgreSQL**, além de ferramentas como **Figma, Docker e Git**.
+🇧🇷 Sou apaixonado por design, tecnologia e experiências digitais interativas. Atualmente curso **Sistemas e Mídias Digitais na Universidade Federal do Ceará (UFC)**, enquanto me desenvolvo como **Desenvolvedor Frontend**, trabalhando com **HTML, CSS, JavaScript, Java** e ferramentas como **Figma**.
+
+Também tenho experiência na área de **suporte técnico de TI**, com atuação em troubleshooting, redes de computadores, sistemas operacionais e resolução de problemas técnicos. Sou técnico em Telecomunicações pelo **IFCE**, formação que contribuiu para construir minha base na área de tecnologia.
+
+Gosto de explorar a interseção entre design e desenvolvimento, criando interfaces que sejam não apenas funcionais, mas também intuitivas e acessíveis.
+
+---
+
+## 🎓 Education & Background | Formação
+
+- 🎓 **Systems and Digital Media** — Federal University of Ceará (UFC) | In progress
+- 📡 **Telecommunications Technician** — Federal Institute of Ceará (IFCE)
+- 💻 **IT Support** — Professional experience in technical support, troubleshooting, infrastructure, and user assistance.
+
+---
+
+## 🎨 Interests & Areas of Focus | Interesses e áreas de atuação
+
+- Frontend Development
+- UI/UX Design and Interface Design
+- Interactive Digital Experiences
+- Web Development
+- Software Development and REST APIs
+- Technology, Design and Digital Media
 
 ---
 
 ## 🛠️ Languages & Tools | Linguagens e Ferramentas
 
-\<p align="center">
-&#x20; \<strong>Programming Languages\</strong>
-&#x20; \<br>\<br>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)" alt="Java" width="40" height="40"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg)" alt="JavaScript" width="40" height="40"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg)" alt="C++" width="40" height="40"/>
-\</p>
+<p align="left">
+  <!-- Programming Languages -->
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css" width="40" height="40"/>
+</p>
 
-\<p align="center">
-&#x20; \<strong>Frontend Development\</strong>
-&#x20; \<br>\<br>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg)" alt="HTML5" width="40" height="40"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg)" alt="CSS3" width="40" height="40"/>
-\</p>
+<p align="left">
+  <!-- Frameworks / Tools -->
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="spring" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="figma" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="bootstrap" width="40" height="40"/>
+</p>
 
-\<p align="center">
-&#x20; \<strong>Backend Development\</strong>
-&#x20; \<br>\<br>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg)" alt="Spring Boot" width="40" height="40"/>
-\</p>
-
-\<p align="center">
-&#x20; \<strong>Databases & Infrastructure\</strong>
-&#x20; \<br>\<br>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg)" alt="PostgreSQL" width="40" height="40"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg)" alt="Redis" width="40" height="40"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg)" alt="Docker" width="40" height="40"/>
-\</p>
-
-\<p align="center">
-&#x20; \<strong>Tools & Design\</strong>
-&#x20; \<br>\<br>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" alt="Git" width="40" height="40"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg)" alt="Figma" width="40" height="40"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg)" alt="Linux" width="40" height="40"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg)" alt="Photoshop" width="40" height="40"/>
-\</p>
+**Also working with:** Spring Boot, Spring Security, Maven, JPA, Flyway, Redis, RabbitMQ, Swagger, JUnit, Vite and Bootstrap.
 
 ---
 
@@ -70,45 +80,46 @@ Venho aprofundando meus conhecimentos em **desenvolvimento Frontend e Backend**,
 
 ### 🔹 [🛒 API REST E-commerce com Spring Boot](https://github.com/elbwrlimx/api-ecommerce)
 
-🇺🇸 A RESTful API for an e-commerce application built with Spring Boot, featuring JWT authentication, product and order management, reporting, Redis caching, and Docker containerization.
+> Sistema completo (em desenvolvimento) com autenticação JWT, gestão de produtos, pedidos, relatórios, cache com Redis e deploy via Docker.
 
-🇧🇷 API REST para uma aplicação de e-commerce desenvolvida com Spring Boot, com autenticação JWT, gerenciamento de produtos e pedidos, relatórios, cache com Redis e conteinerização com Docker.
+**Stack:** `Spring Boot`, `PostgreSQL`, `Spring Security`, `JPA`, `Redis`, `Docker`, `Flyway`  
+**Funcionalidades:** Autenticação, filtros de busca, cache, auditoria, documentação Swagger, testes com JUnit.
 
-**Stack:** `Java` · `Spring Boot` · `Spring Security` · `PostgreSQL` · `JPA` · `Redis` · `Docker` · `Flyway`
+---
 
-**Features | Funcionalidades:**
+## 📚 Currently Exploring | Atualmente estudando
 
-- JWT authentication | Autenticação JWT
-- Product and order management | Gerenciamento de produtos e pedidos
-- Search filters and caching | Filtros de busca e cache
-- Audit and data persistence | Auditoria e persistência de dados
-- API documentation with Swagger
-- Automated tests with JUnit
+🇺🇸 I'm continuously expanding my knowledge in software development, focusing on modern frontend technologies, backend development, databases, and application architecture.
 
-\<p align="center">
-&#x20; \<sub>🚧 Currently in development | Atualmente em desenvolvimento\</sub>
-\</p>
+🇧🇷 Estou sempre buscando ampliar meus conhecimentos em desenvolvimento de software, com foco em tecnologias modernas de frontend, desenvolvimento backend, bancos de dados e arquitetura de aplicações.
 
 ---
 
 ## 📊 GitHub Stats
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=elbwrlimx&show_icons=true&locale=en&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=elbwrlimx\&show_icons=true\&locale=en\&hide_border=true\&theme=transparent)" alt="GitHub Stats" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=elbwrlimx&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=elbwrlimx\&layout=compact\&hide_border=true\&theme=transparent)" alt="Top Languages" /> \</p>
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=elbwrlimx&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=elbwrlimx&theme=transparent&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=elbwrlimx\&theme=transparent\&hide_border=true)" alt="GitHub Streak" /> \</p>
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=elbwrlimx&show_icons=true&locale=en" alt="GitHub Stats" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=elbwrlimx" alt="GitHub Streak" />
+</p>
 
 ---
 
 ## 📫 Contact Me | Contato
 
-\<p align="center">
-&#x20; \<a href="mailto\:elberlima44\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-elberlima44%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-elberlima44%40gmail.com-EA4335?style=flat-square\&logo=gmail\&logoColor=white)" alt="Email" />
-&#x20; \</a>
-&#x20; \<a href="[https://linkedin.com/in/elber-lima-94b070120](https://linkedin.com/in/elber-lima-94b070120)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Elber%20Lima-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Elber%20Lima-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-\</p>
+📧 [elberlima44@gmail.com](mailto:elberlima44@gmail.com)  
+🔗 [LinkedIn](https://linkedin.com/in/elber-lima-94b070120)  
+💻 [GitHub](https://github.com/elbwrlimx)
 
 ---
 
+<p align="center">
+  <i>Building, learning and creating through technology.</i><br>
+  <i>Construindo, aprendendo e criando através da tecnologia.</i>
+</p>
