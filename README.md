@@ -23,7 +23,7 @@ Atualmente curso **Sistemas para Mídias Digitais**, me desenvolvendo como **Des
 
 ## 🛠️ Languages & Tools | Linguagens e Ferramentas
 
-<p align="left">
+<p align="center">
   <!-- Linguagens -->
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" />
@@ -45,26 +45,31 @@ Atualmente curso **Sistemas para Mídias Digitais**, me desenvolvendo como **Des
 
 ## 📦 Featured Projects | Projetos em Destaque
 
+<div align="center">
+
 ### 🔹 [🛒 API REST E-commerce com Spring Boot](https://github.com/elbwrlimx/api-ecommerce)
 
-> Sistema completo (em desenvolvimento) com autenticação JWT, gestão de produtos, pedidos, relatórios, cache com Redis e deploy via Docker.
+Sistema completo (em desenvolvimento) com autenticação JWT, gestão de produtos, pedidos, relatórios, cache com Redis e deploy via Docker.
 
-**Stack:** `Spring Boot`, `PostgreSQL`, `Spring Security`, `JPA`, `Redis`, `Docker`, `Flyway`  
-**Funcionalidades:** Autenticação, filtros de busca, cache, auditoria, documentação Swagger, testes com JUnit
+**Stack:** `Spring Boot` · `PostgreSQL` · `Spring Security` · `JPA` · `Redis` · `Docker` · `Flyway`
+
+**Funcionalidades:** Autenticação · Filtros de busca · Cache · Auditoria · Swagger · Testes com JUnit
+
+</div>
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="left">
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=elbwrlimx&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
 </p>
 
-<p align="left">
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=elbwrlimx&show_icons=true&locale=en" alt="GitHub Stats" />
 </p>
 
-<p align="left">
+<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=elbwrlimx&" alt="GitHub Streak" />
 </p>
 
@@ -72,7 +77,10 @@ Atualmente curso **Sistemas para Mídias Digitais**, me desenvolvendo como **Des
 
 ## 📫 Contact Me | Contato
 
-📧 [elberlima44@gmail.com](mailto:elberlima44@gmail.com)  
-🔗 [LinkedIn](https://linkedin.com/in/elber-lima-94b070120)
+<p align="center">
+  📧 <a href="mailto:elberlima44@gmail.com">elberlima44@gmail.com</a>
+  &nbsp; · &nbsp;
+  🔗 <a href="https://linkedin.com/in/elber-lima-94b070120">LinkedIn</a>
+</p>
 
 ---
