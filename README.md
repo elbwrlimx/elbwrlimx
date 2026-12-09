@@ -1,12 +1,14 @@
 # Hi 👋, I'm Elber | Olá 👋, sou o Elber
 
+<h1 align="center">Hi 👋, I'm Elber</h1>
+
 <p align="center">
   <strong>🇺🇸 Frontend Developer and Digital Media student from Brazil</strong><br>
   <strong>🇧🇷 Desenvolvedor Frontend e estudante de Sistemas e Mídias Digitais</strong>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=elbwrlimx&label=Profile%20views&color=0e75b6&style=flat" alt="elbwrlimx" />
+  <img src="https://komarev.com/ghpvc/?username=elbwrlimx&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
 ---
@@ -49,27 +51,25 @@ Gosto de explorar a interseção entre design e desenvolvimento, criando interfa
 ## 🛠️ Languages & Tools | Linguagens e Ferramentas
 
 <p align="left">
-  <!-- Programming Languages -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/>
 </p>
 
 <p align="left">
-  <!-- Frameworks / Tools -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="spring" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="figma" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="bootstrap" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="Spring" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="Photoshop" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="40" height="40"/>
 </p>
 
 **Also working with:** Spring Boot, Spring Security, Maven, JPA, Flyway, Redis, RabbitMQ, Swagger, JUnit, Vite and Bootstrap.
@@ -82,7 +82,8 @@ Gosto de explorar a interseção entre design e desenvolvimento, criando interfa
 
 > Sistema completo (em desenvolvimento) com autenticação JWT, gestão de produtos, pedidos, relatórios, cache com Redis e deploy via Docker.
 
-**Stack:** `Spring Boot`, `PostgreSQL`, `Spring Security`, `JPA`, `Redis`, `Docker`, `Flyway`  
+**Stack:** `Spring Boot`, `PostgreSQL`, `Spring Security`, `JPA`, `Redis`, `Docker`, `Flyway`
+
 **Funcionalidades:** Autenticação, filtros de busca, cache, auditoria, documentação Swagger, testes com JUnit.
 
 ---
@@ -97,15 +98,15 @@ Gosto de explorar a interseção entre design e desenvolvimento, criando interfa
 
 ## 📊 GitHub Stats
 
-<p align="left">
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=elbwrlimx&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
 </p>
 
-<p align="left">
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=elbwrlimx&show_icons=true&locale=en" alt="GitHub Stats" />
 </p>
 
-<p align="left">
+<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=elbwrlimx" alt="GitHub Streak" />
 </p>
 
@@ -113,9 +114,11 @@ Gosto de explorar a interseção entre design e desenvolvimento, criando interfa
 
 ## 📫 Contact Me | Contato
 
-📧 [elberlima44@gmail.com](mailto:elberlima44@gmail.com)  
-🔗 [LinkedIn](https://linkedin.com/in/elber-lima-94b070120)  
-💻 [GitHub](https://github.com/elbwrlimx)
+<p align="left">
+  📧 <a href="mailto:elberlima44@gmail.com">elberlima44@gmail.com</a><br>
+  🔗 <a href="https://linkedin.com/in/elber-lima-94b070120">LinkedIn</a><br>
+  💻 <a href="https://github.com/elbwrlimx">GitHub</a>
+</p>
 
 ---
 
